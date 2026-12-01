@@ -668,3 +668,4 @@ Nieuws: de EN-knop op nieuwspagina's leidt naar de Engelse homepage (ging naar d
 - 1 dec: Ecler WARM2 heeft een link 'Specsheet (PDF)' naar de datasheet bij Ecler (adres van Maarten).
 - 1 dec: Infinity iFX-640 heeft een link 'Specs' naar de productpagina bij Highlite (adres van Maarten).
 - 1 dec: Wolfmix heeft een link 'Specs' naar de productpagina van de Wolfmix W1 (adres van Maarten).
+- 1 dec: Pioneer DJ DJM-V10 (pioneerdj.com), CDJ-3000X en AlphaTheta Euphonia (alphatheta.com) hebben een link 'Specs' naar de productpagina (adressen van Maarten). Alleen de Technics SL-1200 heeft nog geen link.

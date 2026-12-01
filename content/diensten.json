@@ -26,18 +26,21 @@
               "beeld": "img/diensten/cdj-3000x.jpg",
               "naam": "Pioneer DJ CDJ-3000X",
               "regel": "Industry standard mediaplayer. Met extra groot scherm voor snelle trackselectie",
-              "vul": true
+              "vul": true,
+              "specs": "https://alphatheta.com/en/product/player/cdj-3000x/black/"
             },
             {
               "beeld": "img/diensten/djm-v10.jpg",
               "naam": "Pioneer DJ DJM-V10",
               "regel": "Industry standard workhorse. Met pristine geluidskwaliteit",
-              "vul": true
+              "vul": true,
+              "specs": "https://www.pioneerdj.com/en/landing/djm-v10-6-channel-professional-dj-mixer/"
             },
             {
               "beeld": "img/diensten/euphonia.jpg",
               "naam": "AlphaTheta Euphonia",
-              "regel": "Rotary mixer voor soepel blend mixen. Best of both worlds: digitale helderheid en analoge warmte met Rupert Neve-filters"
+              "regel": "Rotary mixer voor soepel blend mixen. Best of both worlds: digitale helderheid en analoge warmte met Rupert Neve-filters",
+              "specs": "https://alphatheta.com/en/product/dj-mixer/euphonia/black/"
             },
             {
               "beeld": "img/diensten/ecler-warm2.jpg",
