@@ -33,7 +33,7 @@ def blok(b):
             breed = f' class="{cls.strip()}"' if cls.strip() else ""
             ss = p.get("specsheet")  # link naar de specsheet van de fabrikant, achter de productnaam
             if isinstance(ss, str): ss = [{"naam": "", "href": ss}]
-            spec = "".join(f' <a class="spec" href="{e(x["href"])}" target="_blank" rel="noopener">Specsheet {e(x["naam"] + " ") if x["naam"] else ""}(PDF)</a>' for x in (ss or []))
+            spec = "".join(f' <a class="spec" href="{e(x["href"])}" target="_blank" rel="noopener">Specs{e(" " + x["naam"]) if x["naam"] else ""}</a>' for x in (ss or []))
             if p.get("specs"):  # productpagina van de fabrikant waar de specsheet staat
                 spec += f' <a class="spec" href="{e(p["specs"])}" target="_blank" rel="noopener">Specs</a>'
             return f'<figure{breed}>{imgs}<figcaption><strong>{e(p["naam"])}{spec}</strong><span class="regel">{e(p["regel"]).replace(chr(10), "<br>")}</span>{link}</figcaption></figure>'
