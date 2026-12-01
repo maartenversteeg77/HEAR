@@ -21,7 +21,7 @@ def A(nl, en):  # attribuutwaarde (placeholder, aria-label)
     paren.append((f'="{e(nl)}"', f'="{e(en)}"')); return e(nl)
 
 TITEL = "Aanvraag"
-KOP = "Vertel over je event"
+KOP = "Vraag een offerte aan"
 MAIL = '<a href="mailto:maarten@hear.nl">maarten@hear.nl</a>'
 TEL = '<a class="heel" href="tel:+31624560220">+31 6 24560220</a>'
 WA = "https://wa.me/31624560220?text=Hoi%20Maarten%2C%20ik%20heb%20een%20vraag%20over%20HEAR%20voor%20mijn%20event."
