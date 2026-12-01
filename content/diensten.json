@@ -212,7 +212,8 @@
             {
               "beeld": "img/diensten/rdnet.jpg",
               "naam": "Systeemmanagement op laptop of tablet",
-              "regel": "RDNet: elke kast op afstand zien en sturen"
+              "regel": "RDNet: elke kast op afstand zien en sturen",
+              "specs": "https://www.rcf.it/en/products/product-detail/rdnet"
             }
           ]
         },
