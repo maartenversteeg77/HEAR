@@ -31,7 +31,10 @@ def blok(b):
                 link = f'<a class="bekijk" href="{e(p["link"]["href"])}" target="_blank" rel="noopener">{e(p["link"]["tekst"])} ↗</a>' if p.get("link") else ""
             cls = ("breed" if len(beelden) > 1 else "") + (" vul" if p.get("vul") else "")
             breed = f' class="{cls.strip()}"' if cls.strip() else ""
-            return f'<figure{breed}>{imgs}<figcaption><strong>{e(p["naam"])}</strong><span class="regel">{e(p["regel"]).replace(chr(10), "<br>")}</span>{link}</figcaption></figure>'
+            ss = p.get("specsheet")  # link naar de specsheet van de fabrikant, achter de productnaam
+            if isinstance(ss, str): ss = [{"naam": "", "href": ss}]
+            spec = "".join(f' <a class="spec" href="{e(x["href"])}" target="_blank" rel="noopener">Specsheet {e(x["naam"] + " ") if x["naam"] else ""}(PDF)</a>' for x in (ss or []))
+            return f'<figure{breed}>{imgs}<figcaption><strong>{e(p["naam"])}{spec}</strong><span class="regel">{e(p["regel"]).replace(chr(10), "<br>")}</span>{link}</figcaption></figure>'
         rijen = b.get("rijen")  # bv. [3,2,2]: tegels per rij op desktop; daarna rijen zo breed als de laatste
         if rijen:
             spans = []

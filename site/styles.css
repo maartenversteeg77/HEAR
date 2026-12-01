@@ -203,6 +203,8 @@ em,i,cite,address,dfn,var{font-style:normal}
 .producten figure.vul img{object-fit:cover}
 .producten figcaption{margin-top:12px;font-size:14px;line-height:1.45;color:var(--tekstgrijs)}
 .producten figcaption strong{display:block;font:400 clamp(18px,1.4vw,21px)/1.15 var(--kop);color:var(--zwart);margin-bottom:4px}
+.producten figcaption .spec{font:400 12px/1.3 var(--tekst);letter-spacing:.02em;color:var(--tekstgrijs);text-decoration:underline;text-underline-offset:.18em;white-space:nowrap;margin-left:.5em}
+.producten figcaption .spec:hover{color:var(--zwart)}
 .producten+.case-sections .case-section:first-child{border-top:1px solid var(--lijn)}
 .producten.rijen{grid-template-columns:repeat(12,1fr)}
 .producten.rijen figure{grid-column:span var(--s,4)}

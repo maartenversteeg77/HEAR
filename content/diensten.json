@@ -1,5 +1,5 @@
 {
-  "_uitleg": "Bron voor de acht dienstenpagina's. scripts/bouw-diensten.py bouwt er de HTML van. Per pagina: kernzin (kop), beeld (kopbeeld, vullend), intro (grote tekst), blokken (label links, tekst rechts; 'producten' = rij met productbeelden), links (verwijzingen onderaan). Tekst in wij-vorm, geen prijzen, geen superlatieven. Dienstenpagina's openen direct met de productrij (geen kopbeeld); 'beeld' wordt alleen nog gebruikt voor de overzichtstegel. Optioneel per productrij: 'rijen' (bv. [3,2,2]) = aantal tegels per rij op desktop; extra tegels volgen in rijen zo breed als de laatste. Optioneel per pagina: 'cta_tekst' en 'cta_bericht' (knoptekst en voorgevuld WhatsApp-bericht; standaard 'Vraag een voorstel aan'). Optioneel per product: 'vul': true = foto vult de tegel (uitsnede) in plaats van passend met zwarte randen.",
+  "_uitleg": "Bron voor de acht dienstenpagina's. scripts/bouw-diensten.py bouwt er de HTML van. Per pagina: kernzin (kop), beeld (kopbeeld, vullend), intro (grote tekst), blokken (label links, tekst rechts; 'producten' = rij met productbeelden), links (verwijzingen onderaan). Tekst in wij-vorm, geen prijzen, geen superlatieven. Dienstenpagina's openen direct met de productrij (geen kopbeeld); 'beeld' wordt alleen nog gebruikt voor de overzichtstegel. Optioneel per productrij: 'rijen' (bv. [3,2,2]) = aantal tegels per rij op desktop; extra tegels volgen in rijen zo breed als de laatste. Optioneel per pagina: 'cta_tekst' en 'cta_bericht' (knoptekst en voorgevuld WhatsApp-bericht; standaard 'Vraag een voorstel aan'). Optioneel per product: 'vul': true = foto vult de tegel (uitsnede) in plaats van passend met zwarte randen. Optioneel per product: 'specsheet' = adres van de specsheet (PDF) bij de fabrikant, of een lijst [{naam, href}] als één tegel twee producten toont; de link 'Specsheet (PDF)' komt achter de productnaam.",
   "paginas": [
     {
       "bestand": "booth-dj-gear.html",
@@ -54,12 +54,23 @@
             {
               "beeld": "img/diensten/kx515-808-opties.jpg",
               "naam": "RCF SUB 808-AS en KX 515-A",
-              "regel": "Deze compacte sub-topcombo is niet alleen nuttig voor lezingen en intieme cocktailparty's, maar ook als dj-boothmonitor"
+              "regel": "Deze compacte sub-topcombo is niet alleen nuttig voor lezingen en intieme cocktailparty's, maar ook als dj-boothmonitor",
+              "specsheet": [
+                {
+                  "naam": "SUB 808-AS",
+                  "href": "https://www.rcf.it/en/products/product-detail/sub-808-as?p_p_id=it_dvel_rcf_products_frontend_web_portlet_ProductInformationsPortlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=downloadProductFileEntry&p_p_cacheability=cacheLevelPage&_it_dvel_rcf_products_frontend_web_portlet_ProductInformationsPortlet_productCode=STP1321&_it_dvel_rcf_products_frontend_web_portlet_ProductInformationsPortlet_profileId=408279"
+                },
+                {
+                  "naam": "KX 515-A",
+                  "href": "https://www.rcf.it/en/products/product-detail/kx-515-a?p_p_id=it_dvel_rcf_products_frontend_web_portlet_ProductInformationsPortlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=downloadProductFileEntry&p_p_cacheability=cacheLevelPage&_it_dvel_rcf_products_frontend_web_portlet_ProductInformationsPortlet_productCode=STP1304&_it_dvel_rcf_products_frontend_web_portlet_ProductInformationsPortlet_profileId=408273"
+                }
+              ]
             },
             {
               "beeld": "img/diensten/kxm-25.jpg",
               "naam": "RCF KXM 25-A",
-              "regel": "Floormonitor, 15\" woofer en hoorn coaxiaal. Krachtig (137 dB), punchy en coherent, vanaf 50 Hz"
+              "regel": "Floormonitor, 15\" woofer en hoorn coaxiaal. Krachtig (137 dB), punchy en coherent, vanaf 50 Hz",
+              "specsheet": "https://www.rcf.it/en/products/product-detail/kxm-25-a?p_p_id=it_dvel_rcf_products_frontend_web_portlet_ProductInformationsPortlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=downloadProductFileEntry&p_p_cacheability=cacheLevelPage&_it_dvel_rcf_products_frontend_web_portlet_ProductInformationsPortlet_productCode=STP1500&_it_dvel_rcf_products_frontend_web_portlet_ProductInformationsPortlet_profileId=444484"
             }
           ],
           "rijen": [
@@ -135,22 +146,35 @@
             {
               "beeld": "img/diensten/kxl-4a.jpg",
               "naam": "RCF KXL 4-A",
-              "regel": "Hybride top met point source- én line source-kenmerken. 2× 10\" + 4\" hoorn 100° × 25°, verticaal te koppelen voor verre worp, met 'far' DSP-presets"
+              "regel": "Hybride top met point source- én line source-kenmerken. 2× 10\" + 4\" hoorn 100° × 25°, verticaal te koppelen voor verre worp, met 'far' DSP-presets",
+              "specsheet": "https://www.rcf.it/en/products/product-detail/kxl-4-a?p_p_id=it_dvel_rcf_products_frontend_web_portlet_ProductInformationsPortlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=downloadProductFileEntry&p_p_cacheability=cacheLevelPage&_it_dvel_rcf_products_frontend_web_portlet_ProductInformationsPortlet_productCode=STP1275&_it_dvel_rcf_products_frontend_web_portlet_ProductInformationsPortlet_profileId=394860"
             },
             {
               "beeld": "img/diensten/sub-9019.jpg",
               "naam": "RCF SUB 9019-AS",
-              "regel": "19-inch subwoofer, tot 30 Hz, cardioïde presets"
+              "regel": "19-inch subwoofer, tot 30 Hz, cardioïde presets",
+              "specsheet": "https://www.rcf.it/en/products/product-detail/sub-9019-as?p_p_id=it_dvel_rcf_products_frontend_web_portlet_ProductInformationsPortlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=downloadProductFileEntry&p_p_cacheability=cacheLevelPage&_it_dvel_rcf_products_frontend_web_portlet_ProductInformationsPortlet_productCode=STP1308&_it_dvel_rcf_products_frontend_web_portlet_ProductInformationsPortlet_profileId=403460"
             },
             {
               "beeld": "img/diensten/kx515-808-opties.jpg",
               "naam": "RCF SUB 808-AS en KX 515-A",
-              "regel": "Deze compacte sub-topcombo is ideaal voor lezingen en intieme cocktailparty's, en daarnaast toepasbaar als krachtige en heldere dj-boothmonitor. De KX 515-A top is ook ideaal als frontfill of delay bij grotere events, ter ondersteuning van de KXL 4-A toppen"
+              "regel": "Deze compacte sub-topcombo is ideaal voor lezingen en intieme cocktailparty's, en daarnaast toepasbaar als krachtige en heldere dj-boothmonitor. De KX 515-A top is ook ideaal als frontfill of delay bij grotere events, ter ondersteuning van de KXL 4-A toppen",
+              "specsheet": [
+                {
+                  "naam": "SUB 808-AS",
+                  "href": "https://www.rcf.it/en/products/product-detail/sub-808-as?p_p_id=it_dvel_rcf_products_frontend_web_portlet_ProductInformationsPortlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=downloadProductFileEntry&p_p_cacheability=cacheLevelPage&_it_dvel_rcf_products_frontend_web_portlet_ProductInformationsPortlet_productCode=STP1321&_it_dvel_rcf_products_frontend_web_portlet_ProductInformationsPortlet_profileId=408279"
+                },
+                {
+                  "naam": "KX 515-A",
+                  "href": "https://www.rcf.it/en/products/product-detail/kx-515-a?p_p_id=it_dvel_rcf_products_frontend_web_portlet_ProductInformationsPortlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=downloadProductFileEntry&p_p_cacheability=cacheLevelPage&_it_dvel_rcf_products_frontend_web_portlet_ProductInformationsPortlet_productCode=STP1304&_it_dvel_rcf_products_frontend_web_portlet_ProductInformationsPortlet_profileId=408273"
+                }
+              ]
             },
             {
               "beeld": "img/diensten/kxm-25.jpg",
               "naam": "RCF KXM 25-A",
-              "regel": "Floormonitor, 15\" woofer en hoorn coaxiaal. Krachtig (137 dB), punchy en coherent, vanaf 50 Hz"
+              "regel": "Floormonitor, 15\" woofer en hoorn coaxiaal. Krachtig (137 dB), punchy en coherent, vanaf 50 Hz",
+              "specsheet": "https://www.rcf.it/en/products/product-detail/kxm-25-a?p_p_id=it_dvel_rcf_products_frontend_web_portlet_ProductInformationsPortlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=downloadProductFileEntry&p_p_cacheability=cacheLevelPage&_it_dvel_rcf_products_frontend_web_portlet_ProductInformationsPortlet_productCode=STP1500&_it_dvel_rcf_products_frontend_web_portlet_ProductInformationsPortlet_profileId=444484"
             },
             {
               "beeld": "img/diensten/prospect-top.jpg",
@@ -228,12 +252,14 @@
             {
               "beeld": "img/diensten/par-beam.jpg",
               "naam": "ADJ Par Z150 RGBA Plus",
-              "regel": "Accugevoede spot met 5 tot 20 uur werktijd. Drie instelbare breedtes tot volle wash waarmee je een ruimte inkleurt. Full-colour en diverse wittinten voor natuurlijke huidtint. Draadloos aangestuurd door een Wolfmix controller"
+              "regel": "Accugevoede spot met 5 tot 20 uur werktijd. Drie instelbare breedtes tot volle wash waarmee je een ruimte inkleurt. Full-colour en diverse wittinten voor natuurlijke huidtint. Draadloos aangestuurd door een Wolfmix controller",
+              "specsheet": "https://www.adj.com/cdn/shop/files/9e3ea613c086b535971e675bace49e7f80168a35_PAR_Z150_RGBA_Plus_Cut_Sheet.pdf"
             },
             {
               "beeld": "img/diensten/pixelpars.jpg",
               "naam": "ADJ ElectraPix Par 7",
-              "regel": "Ledspot met zeven lenzen die elk apart aan te sturen zijn, waardoor hij lijkt te bewegen en verlopen. Per zes stuks in een oplaadcase, met een gebruiksduur instelbaar van 5 tot 20 uur. Deze spot is met een bijpassend accessoire te transformeren tot glazen lichtzuil van een meter hoog"
+              "regel": "Ledspot met zeven lenzen die elk apart aan te sturen zijn, waardoor hij lijkt te bewegen en verlopen. Per zes stuks in een oplaadcase, met een gebruiksduur instelbaar van 5 tot 20 uur. Deze spot is met een bijpassend accessoire te transformeren tot glazen lichtzuil van een meter hoog",
+              "specsheet": "https://assets.centryngroup.com/dl/files/ElectraPixPar7_CutSheet.pdf"
             },
             {
               "beeld": "img/diensten/lichtbuizen-podium.jpg",
@@ -253,7 +279,8 @@
             {
               "beeld": "img/diensten/entourage.jpg",
               "naam": "ADJ Entourage hazer",
-              "regel": "Deze hazer creëert een egale, lichte nevel in de zaal die het zicht niet beperkt en lichteffecten veel meer impact geeft. Op waterbasis, dus het laat geen plakkerige olie achter op de vloer en meubels in de venue. Let op: een hazer triggert minder snel een brandalarm dan een rookmachine, maar check dit altijd bij de locatie"
+              "regel": "Deze hazer creëert een egale, lichte nevel in de zaal die het zicht niet beperkt en lichteffecten veel meer impact geeft. Op waterbasis, dus het laat geen plakkerige olie achter op de vloer en meubels in de venue. Let op: een hazer triggert minder snel een brandalarm dan een rookmachine, maar check dit altijd bij de locatie",
+              "specsheet": "https://adj.eu/mwdownloads/download/link/id/880"
             },
             {
               "beeld": "img/diensten/truss-sixty82.jpg",
@@ -312,7 +339,8 @@
               "link": {
                 "tekst": "Bekijk de Focus Compact",
                 "href": "https://youtu.be/2CalKo7ov7U"
-              }
+              },
+              "specsheet": "https://www.adj.eu/mwdownloads/download/link/id/2016"
             },
             {
               "beelden": [
