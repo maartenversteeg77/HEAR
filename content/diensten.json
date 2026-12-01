@@ -43,7 +43,8 @@
               "beeld": "img/diensten/ecler-warm2.jpg",
               "naam": "Ecler WARM2",
               "regel": "Rotary mixer. Vergis je niet in zijn formaat: warm geluid voor wanneer booth space beperkt is",
-              "vul": true
+              "vul": true,
+              "specsheet": "https://assets.ecler.com/images/downloads/data-sheets/Ecler_WARM2_Data_Sheet.pdf"
             },
             {
               "beeld": "img/diensten/turntable.jpg",
