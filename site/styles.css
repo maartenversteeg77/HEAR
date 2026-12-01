@@ -208,7 +208,7 @@ em,i,cite,address,dfn,var{font-style:normal}
 .producten+.case-sections .case-section:first-child{border-top:1px solid var(--lijn)}
 .producten.rijen{grid-template-columns:repeat(12,1fr)}
 .producten.rijen figure{grid-column:span var(--s,4)}
-@media (max-width:700px){.producten{grid-template-columns:repeat(2,1fr);gap:14px}.producten.rijen figure{grid-column:span 6}}
+@media (max-width:700px){.producten{grid-template-columns:1fr;gap:26px}.producten.rijen{grid-template-columns:1fr}.producten.rijen figure{grid-column:auto}.producten figcaption{font-size:15px}}
 .producten figure.breed{grid-column:1/-1}
 .producten figure.breed+figure.breed{margin-top:clamp(20px,3vw,44px)}
 .producten figure.breed figcaption{margin-top:18px;max-width:none;font-size:16px;line-height:1.55}
