@@ -1,5 +1,5 @@
 {
-  "_uitleg": "Bron voor de acht dienstenpagina's. scripts/bouw-diensten.py bouwt er de HTML van. Per pagina: kernzin (kop), beeld (kopbeeld, vullend), intro (grote tekst), blokken (label links, tekst rechts; 'producten' = rij met productbeelden), links (verwijzingen onderaan). Tekst in wij-vorm, geen prijzen, geen superlatieven. Dienstenpagina's openen direct met de productrij (geen kopbeeld); 'beeld' wordt alleen nog gebruikt voor de overzichtstegel. Optioneel per productrij: 'rijen' (bv. [3,2,2]) = aantal tegels per rij op desktop; extra tegels volgen in rijen zo breed als de laatste. Optioneel per pagina: 'cta_tekst' en 'cta_bericht' (knoptekst en voorgevuld WhatsApp-bericht; standaard 'Vraag een voorstel aan'). Optioneel per product: 'vul': true = foto vult de tegel (uitsnede) in plaats van passend met zwarte randen. Optioneel per product: 'specsheet' = adres van de specsheet (PDF) bij de fabrikant, of een lijst [{naam, href}] als één tegel twee producten toont; de link 'Specsheet (PDF)' komt achter de productnaam.",
+  "_uitleg": "Bron voor de acht dienstenpagina's. scripts/bouw-diensten.py bouwt er de HTML van. Per pagina: kernzin (kop), beeld (kopbeeld, vullend), intro (grote tekst), blokken (label links, tekst rechts; 'producten' = rij met productbeelden), links (verwijzingen onderaan). Tekst in wij-vorm, geen prijzen, geen superlatieven. Dienstenpagina's openen direct met de productrij (geen kopbeeld); 'beeld' wordt alleen nog gebruikt voor de overzichtstegel. Optioneel per productrij: 'rijen' (bv. [3,2,2]) = aantal tegels per rij op desktop; extra tegels volgen in rijen zo breed als de laatste. Optioneel per pagina: 'cta_tekst' en 'cta_bericht' (knoptekst en voorgevuld WhatsApp-bericht; standaard 'Vraag een voorstel aan'). Optioneel per product: 'vul': true = foto vult de tegel (uitsnede) in plaats van passend met zwarte randen. Optioneel per product: 'specsheet' = adres van de specsheet (PDF) bij de fabrikant, of een lijst [{naam, href}] als één tegel twee producten toont; de link 'Specsheet (PDF)' komt achter de productnaam. Of 'specs' = adres van de productpagina van de fabrikant waar de specsheet staat; de link heet dan 'Specs' (zonder PDF).",
   "paginas": [
     {
       "bestand": "booth-dj-gear.html",
@@ -179,17 +179,20 @@
             {
               "beeld": "img/diensten/prospect-top.jpg",
               "naam": "Brooklyn Audio Prospect",
-              "regel": "15-inch 3-weg top. Asymmetrische hoorn 0° tot −20°. Worp tot 35 meter"
+              "regel": "15-inch 3-weg top. Asymmetrische hoorn 0° tot −20°. Worp tot 35 meter",
+              "specs": "https://brooklyn-audio.com/ba-prospect-top-product"
             },
             {
               "beeld": "img/diensten/brooklyn-x21.jpg",
               "naam": "Brooklyn Audio X21",
-              "regel": "Zeer krachtige en strakke 21\" subwoofer"
+              "regel": "Zeer krachtige en strakke 21\" subwoofer",
+              "specs": "https://brooklyn-audio.com/ba-x21-subwoofer"
             },
             {
               "beeld": "img/diensten/yamaha-dm3.jpg",
               "naam": "Yamaha DM3",
-              "regel": "Klein, maar groot. Compacte digitale mengtafel met véél kanalen en technologie onder het scherm. Voor sprekers en live acts."
+              "regel": "Klein, maar groot. Compacte digitale mengtafel met véél kanalen en technologie onder het scherm. Voor sprekers en live acts.",
+              "specs": "https://nl.yamaha.com/nl/audio/portable-pa/products/mixers/dm3/#d2013449"
             },
             {
               "beeld": "img/diensten/revers-microfoon.jpg",
