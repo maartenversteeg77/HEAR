@@ -53,7 +53,8 @@
               "beeld": "img/diensten/turntable.jpg",
               "naam": "Technics SL-1200",
               "regel": "Need we say more?",
-              "vul": true
+              "vul": true,
+              "specs": "https://www.technics.com/nl/producten/serie-dj/sl-1210mkx.html"
             },
             {
               "beeld": "img/diensten/kx515-808-opties.jpg",
