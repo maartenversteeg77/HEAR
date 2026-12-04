@@ -80,6 +80,12 @@ body.menu-open{overflow:hidden}
 .hero .lead{font-size:clamp(18px,1.5vw,22px);line-height:1.5;color:#e2e1dc;margin:0 0 18px;text-wrap:balance}
 .hero .feiten{font:500 12px/1.6 var(--tekst);letter-spacing:.16em;text-transform:uppercase;color:#a9a8a3;margin:0 0 32px}
 .hero-acties{display:flex;flex-wrap:wrap;align-items:center;gap:18px 30px}
+.hero-acties{flex-wrap:nowrap;gap:10px}
+.hero-acties .wa{min-width:0;justify-content:center;gap:10px;padding:14px 22px 14px 20px;font-size:16px;white-space:nowrap}
+.hero-acties .wa svg{width:19px;height:19px}
+.hero-acties .wa span{flex:none}
+.hero-acties .wa-lijn{background:none;color:var(--wit);border-color:var(--wit)}
+@media (max-width:480px){.hero-acties{gap:7px}.hero-acties .wa{flex:1 1 auto;gap:7px;padding:13px 11px;font-size:14px}.hero-acties .wa svg{width:16px;height:16px}}
 .tekstlink{font:500 13px/1 var(--tekst);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:4px}
 
 /* ---------- statement (koraal vlak, zwarte tekst) ---------- */
