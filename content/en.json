@@ -982,6 +982,10 @@
         "<span>Ask a question</span>"
       ],
       [
+        ">Korte vraag? Stuur een appje</a>",
+        ">Quick question? Send a WhatsApp</a>"
+      ],
+      [
         "data-bekijk=\"Bekijk communicatieadvies\"><span class=\"pl-titel\">Communicatieadvies</span><small>boodschap, speeches, uitnodigingen, video</small>",
         "data-bekijk=\"See communications advice\"><span class=\"pl-titel\">Communications advice</span><small>message, speeches, invitations, video</small>"
       ],
