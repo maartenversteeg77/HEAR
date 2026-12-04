@@ -564,3 +564,23 @@ h2.strip-kop a:hover,h2.strip-kop a:focus-visible{text-decoration:underline;text
 /* Mobiel productblok (21 nov): geluid en dj-gear op rij 1, de drie soorten licht op rij 2 */
 .pm-breek{display:none}
 @media (max-width:900px){.pm-tabs{row-gap:0;column-gap:8px;margin-bottom:14px}.pm-tab{margin-bottom:8px;padding:12px 10px}.pm-breek{display:block;flex:0 0 100%;height:0}.pm-breek[hidden]{display:none}.pm-tab[data-g="p"]{flex:1 1 0;min-width:0}.pm-breek~.pm-tab[data-g="p"]{white-space:normal;text-wrap:balance;line-height:1.15}.pm-tab[data-c="sfeer"]{flex:5.4 1 0}.pm-tab[data-c="dansvloer"]{flex:7.2 1 0}.pm-tab[data-c="vintage"]{flex:8.6 1 0}}
+
+/* Producten en diensten op de homepage (4 dec): desktop zes tegels, mobiel vier schakelaars */
+.pt-raster{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.pt-tegel{display:grid;grid-template-rows:auto 1fr;background:#232423;border-radius:10px;overflow:hidden;color:var(--wit);text-decoration:none;min-width:0}
+.pt-tegel img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;transition:transform .4s}
+.pt-tegel:hover img{transform:scale(1.03)}
+.pt-tegel:focus-visible{outline:2px solid var(--koraal);outline-offset:3px}
+.pt-tekst{display:block;padding:14px 16px 16px}
+.pt-titel{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font:300 26px/1.1 var(--kop)}
+.pt-titel i{font:400 18px/1 var(--tekst);flex:none}
+.pt-titel span{min-width:0;hyphens:manual;overflow-wrap:break-word}
+.pt-sub{display:block;margin-top:5px;font:400 14px/1.4 var(--tekst);color:#c9c8c3}
+.pt-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 20px}
+.pt-tabs .pl-tab{text-align:center;padding:13px 8px}
+.pt-raster [hidden]{display:none}
+.pt-smal{display:none}
+@media (max-width:900px){.pt-breed{display:none}.pt-smal{display:block}.productlijst.pt{padding-bottom:clamp(44px,10vw,64px)}
+.pt-raster{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pt-tegel img{aspect-ratio:4/3}.pt-tekst{padding:11px 12px 13px}.pt-titel{font-size:21px}.pt-titel i{font-size:15px}.pt-sub{font-size:12.5px;line-height:1.35}}
+@media (max-width:520px){.pt-tabs{gap:6px}.pt-tabs .pl-tab{padding:12px 4px;font-size:10.5px;letter-spacing:.08em}}

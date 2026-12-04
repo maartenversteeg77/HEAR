@@ -866,116 +866,32 @@
         ">High-end products and services</h2>"
       ],
       [
-        "aria-label=\"Producten en diensten\"",
-        "aria-label=\"Products and services\""
-      ],
-      [
         "<a class=\"tekstlink\" href=\"over-hear.html\">Founder story</a><a class=\"tekstlink\" href=\"partners.html\">Netwerkpartners</a><a class=\"tekstlink\" href=\"principes.html\">Waarden en uitgangspunten</a>",
         "<a class=\"tekstlink\" href=\"over-hear.html\">Founder story</a><a class=\"tekstlink\" href=\"partners.html\">Network partners</a><a class=\"tekstlink\" href=\"principes.html\">Values and principles</a>"
-      ],
-      [
-        "aria-label=\"Kies een categorie\"",
-        "aria-label=\"Choose a category\""
-      ],
-      [
-        "<span class=\"pl-k-titel\">Dj-gear</span><small class=\"pl-k-sub\">CDJ-3000X, V10, Euphonia, WARM2 en booth</small>",
-        "<span class=\"pl-k-titel\">DJ gear</span><small class=\"pl-k-sub\">CDJ-3000X, V10, Euphonia, WARM2 and booth</small>"
-      ],
-      [
-        "<span>Bekijk assortiment</span> →</a>",
-        "<span>View the range</span> →</a>"
-      ],
-      [
-        "data-bekijk=\"Bekijk assortiment\"><span class=\"pl-titel\">Dj-gear</span><small>CDJ-3000X, V10, Euphonia, WARM2 en booth</small>",
-        "data-bekijk=\"View the range\"><span class=\"pl-titel\">DJ gear</span><small>CDJ-3000X, V10, Euphonia, WARM2 and booth</small>"
       ],
       [
         "alt=\"AlphaTheta Euphonia rotary mixer in rood licht\"",
         "alt=\"AlphaTheta Euphonia rotary mixer in red light\""
       ],
       [
-        "data-i=\"0\" data-g=\"p\">Dj-gear</button>",
-        "data-i=\"0\" data-g=\"p\">DJ gear</button>"
-      ],
-      [
-        "data-bekijk=\"Bekijk assortiment\"><span class=\"pl-titel\">Geluid</span><small>RCF KX en Brooklyn Audio</small>",
-        "data-bekijk=\"View the range\"><span class=\"pl-titel\">Sound</span><small>RCF KX and Brooklyn Audio</small>"
-      ],
-      [
         "alt=\"RCF KX-serie: drie topkasten naast elkaar\"",
         "alt=\"RCF KX series: three tops side by side\""
-      ],
-      [
-        "data-i=\"1\" data-g=\"p\">Geluid</button>",
-        "data-i=\"1\" data-g=\"p\">Sound</button>"
-      ],
-      [
-        "data-bekijk=\"Bekijk assortiment\"><span class=\"pl-titel\">Sfeerlicht</span><small>accu-washlights, theaterspots, hazer</small>",
-        "data-bekijk=\"View the range\"><span class=\"pl-titel\">Ambient lighting</span><small>battery washlights, theatre spots, hazer</small>"
       ],
       [
         "alt=\"ADJ ElectraPix Par 7 met lichtzuilen en bol\"",
         "alt=\"ADJ ElectraPix Par 7 with light columns and globe\""
       ],
       [
-        "data-i=\"2\" data-g=\"p\">Sfeerlicht</button>",
-        "data-i=\"2\" data-g=\"p\">Ambient lighting</button>"
-      ],
-      [
-        "data-bekijk=\"Bekijk assortiment\"><span class=\"pl-titel\">Dansvloerlicht</span><small>hybride moving heads en lichtshows</small>",
-        "data-bekijk=\"View the range\"><span class=\"pl-titel\">Dancefloor lighting</span><small>hybrid moving heads and light shows</small>"
-      ],
-      [
         "alt=\"Rode en blauwe lichtbundels van moving heads\"",
         "alt=\"Red and blue light beams from moving heads\""
-      ],
-      [
-        "data-i=\"3\" data-g=\"p\">Dansvloerlicht</button>",
-        "data-i=\"3\" data-g=\"p\">Dancefloor lighting</button>"
-      ],
-      [
-        "data-bekijk=\"Bekijk assortiment\"><span class=\"pl-titel\">90&#x27;s vintage licht</span><small>Astrodisco en Golden Scan</small>",
-        "data-bekijk=\"View the range\"><span class=\"pl-titel\">90s vintage lighting</span><small>Astrodisco and Golden Scan</small>"
       ],
       [
         "alt=\"Clay Paky Astrodisco\"",
         "alt=\"Clay Paky Astrodisco\""
       ],
       [
-        "data-i=\"4\" data-g=\"p\">90&#x27;s vintage licht</button>",
-        "data-i=\"4\" data-g=\"p\">90s vintage lighting</button>"
-      ],
-      [
-        "data-bekijk=\"Bekijk aankoopadvies\"><span class=\"pl-titel\">Aankoopadvies licht en geluid</span><small>merkonafhankelijk, voor venues</small>",
-        "data-bekijk=\"See purchase advice\"><span class=\"pl-titel\">Purchase advice for light and sound</span><small>brand-independent, for venues</small>"
-      ],
-      [
-        "data-i=\"8\" data-g=\"d\">Aankoopadvies licht en geluid</button>",
-        "data-i=\"8\" data-g=\"d\">Purchase advice for light and sound</button>"
-      ],
-      [
-        "data-bekijk=\"Bekijk artiesten\"><span class=\"pl-titel\">Dj&#x27;s en artiesten</span><small>vocalist, saxofonist, percussionist</small>",
-        "data-bekijk=\"See artists\"><span class=\"pl-titel\">DJs and artists</span><small>vocalist, saxophonist, percussionist</small>"
-      ],
-      [
         "alt=\"Tuinfeest met dj en saxofonist\"",
         "alt=\"Garden party with DJ and saxophonist\""
-      ],
-      [
-        "data-i=\"6\" data-g=\"d\">Dj&#x27;s en artiesten</button>",
-        "data-i=\"6\" data-g=\"d\">DJs and artists</button>"
-      ],
-      [
-        "data-bekijk=\"Bekijk Coffee cuts\"><span class=\"pl-titel\">Coffee cuts</span><small>playlists of een live dj voor je koffiebar of bar</small>",
-        "data-bekijk=\"See Coffee cuts\"><span class=\"pl-titel\">Coffee cuts</span><small>playlists or a live DJ for your coffee bar or bar</small>"
-      ],
-      [
-        "data-bekijk=\"Bekijk assortiment\"><span class=\"pl-titel\">Alle producten en diensten</span><small>het complete aanbod</small>",
-        "data-bekijk=\"View the range\"><span class=\"pl-titel\">All products and services</span><small>the complete range</small>"
-      ],
-      [
-        "alt=\"Lichtbundels boven een podium\"",
-        "alt=\"Light beams above a stage\""
       ],
       [
         "<span>Stel een vraag</span>",
@@ -986,36 +902,8 @@
         ">Quick question? Send a WhatsApp</a>"
       ],
       [
-        "data-bekijk=\"Bekijk communicatieadvies\"><span class=\"pl-titel\">Communicatieadvies</span><small>boodschap, speeches, uitnodigingen, video</small>",
-        "data-bekijk=\"See communications advice\"><span class=\"pl-titel\">Communications advice</span><small>message, speeches, invitations, video</small>"
-      ],
-      [
-        "data-i=\"5\" data-g=\"d\">Communicatieadvies</button>",
-        "data-i=\"5\" data-g=\"d\">Communications advice</button>"
-      ],
-      [
-        "alt=\"Maarten Versteeg in een blauw colbert\"",
-        "alt=\"Maarten Versteeg in a blue jacket\""
-      ],
-      [
         "alt=\"Coffee cuts: glas koffie op een vinylplaat in de zon\"",
         "alt=\"Coffee cuts: a glass of coffee on a vinyl record in the sun\""
-      ],
-      [
-        "<li class=\"pl-groep\" aria-hidden=\"true\">Producten</li>",
-        "<li class=\"pl-groep\" aria-hidden=\"true\">Products</li>"
-      ],
-      [
-        "<li class=\"pl-groep\" aria-hidden=\"true\">Diensten</li>",
-        "<li class=\"pl-groep\" aria-hidden=\"true\">Services</li>"
-      ],
-      [
-        "<span class=\"pl-groep\">Producten</span>",
-        "<span class=\"pl-groep\">Products</span>"
-      ],
-      [
-        "<span class=\"pl-groep\">Diensten</span>",
-        "<span class=\"pl-groep\">Services</span>"
       ],
       [
         "<p class=\"over-label\" aria-hidden=\"true\">Over HEAR</p>",
@@ -1078,14 +966,6 @@
         "aria-label=\"Type of offer\""
       ],
       [
-        ">Licht, geluid en dj-gear</button>",
-        ">Light, sound and DJ gear</button>"
-      ],
-      [
-        ">Dj&#x27;s, advies en meer</button>",
-        ">DJs, advice and more</button>"
-      ],
-      [
         "<a href=\"artiesten.html\">Dj's</a>",
         "<a href=\"artiesten.html\">DJs</a>"
       ],
@@ -1126,96 +1006,124 @@
         "aria-label=\"Image 4\""
       ],
       [
-        "<span class=\"pl-k-label\">Kies een categorie</span>",
-        "<span class=\"pl-k-label\">Choose a category</span>"
-      ],
-      [
-        "<span class=\"pl-k-label pl-lijst-label\">Kies een categorie</span>",
-        "<span class=\"pl-k-label pl-lijst-label\">Choose a category</span>"
-      ],
-      [
-        "<div class=\"pm-tabs\" role=\"tablist\" aria-labelledby=\"pm-kies\" hidden><button type=\"button\" class=\"pm-tab\" role=\"tab\" aria-selected=\"true\" data-c=\"geluid\" data-g=\"p\">Geluid</button><button type=\"button\" class=\"pm-tab\" role=\"tab\" aria-selected=\"false\" data-c=\"dj\" data-g=\"p\">Dj-gear</button><i class=\"pm-breek\" data-g=\"p\" aria-hidden=\"true\"></i><button type=\"button\" class=\"pm-tab\" role=\"tab\" aria-selected=\"false\" data-c=\"sfeer\" data-g=\"p\">Sfeerlicht</button><button type=\"button\" class=\"pm-tab\" role=\"tab\" aria-selected=\"false\" data-c=\"dansvloer\" data-g=\"p\">Dansvloerlicht</button><button type=\"button\" class=\"pm-tab\" role=\"tab\" aria-selected=\"false\" data-c=\"vintage\" data-g=\"p\">90&#x27;s vintage licht</button><button type=\"button\" class=\"pm-tab\" role=\"tab\" aria-selected=\"false\" data-c=\"muziek\" data-g=\"d\">Dj&#x27;s en artiesten</button><button type=\"button\" class=\"pm-tab\" role=\"tab\" aria-selected=\"false\" data-c=\"coffee\" data-g=\"d\">Coffee cuts</button><button type=\"button\" class=\"pm-tab\" role=\"tab\" aria-selected=\"false\" data-c=\"communicatie\" data-g=\"d\">Communicatieadvies</button><button type=\"button\" class=\"pm-tab\" role=\"tab\" aria-selected=\"false\" data-c=\"aankoop\" data-g=\"d\">Aankoopadvies</button></div>",
-        "<div class=\"pm-tabs\" role=\"tablist\" aria-labelledby=\"pm-kies\" hidden><button type=\"button\" class=\"pm-tab\" role=\"tab\" aria-selected=\"true\" data-c=\"geluid\" data-g=\"p\">Sound</button><button type=\"button\" class=\"pm-tab\" role=\"tab\" aria-selected=\"false\" data-c=\"dj\" data-g=\"p\">DJ gear</button><i class=\"pm-breek\" data-g=\"p\" aria-hidden=\"true\"></i><button type=\"button\" class=\"pm-tab\" role=\"tab\" aria-selected=\"false\" data-c=\"sfeer\" data-g=\"p\">Ambient lighting</button><button type=\"button\" class=\"pm-tab\" role=\"tab\" aria-selected=\"false\" data-c=\"dansvloer\" data-g=\"p\">Dancefloor lighting</button><button type=\"button\" class=\"pm-tab\" role=\"tab\" aria-selected=\"false\" data-c=\"vintage\" data-g=\"p\">90s vintage lighting</button><button type=\"button\" class=\"pm-tab\" role=\"tab\" aria-selected=\"false\" data-c=\"muziek\" data-g=\"d\">DJs and artists</button><button type=\"button\" class=\"pm-tab\" role=\"tab\" aria-selected=\"false\" data-c=\"coffee\" data-g=\"d\">Coffee cuts</button><button type=\"button\" class=\"pm-tab\" role=\"tab\" aria-selected=\"false\" data-c=\"communicatie\" data-g=\"d\">Communications advice</button><button type=\"button\" class=\"pm-tab\" role=\"tab\" aria-selected=\"false\" data-c=\"aankoop\" data-g=\"d\">Purchase advice</button></div>"
-      ],
-      [
-        "<span class=\"pm-label\" id=\"pm-kies\">Kies een categorie</span>",
-        "<span class=\"pm-label\" id=\"pm-kies\">Choose a category</span>"
-      ],
-      [
-        "<span class=\"pm-titel\">Geluid</span>",
-        "<span class=\"pm-titel\">Sound</span>"
-      ],
-      [
-        "<span class=\"pm-sub\">RCF KX en Brooklyn Audio</span>",
-        "<span class=\"pm-sub\">RCF KX and Brooklyn Audio</span>"
-      ],
-      [
-        "<span class=\"pm-titel\">Dj-gear</span>",
-        "<span class=\"pm-titel\">DJ gear</span>"
-      ],
-      [
-        "<span class=\"pm-sub\">CDJ-3000X, V10, Euphonia, WARM2 en booth</span>",
-        "<span class=\"pm-sub\">CDJ-3000X, V10, Euphonia, WARM2 and booth</span>"
-      ],
-      [
-        "<span class=\"pm-titel\">Sfeerlicht</span>",
-        "<span class=\"pm-titel\">Ambient lighting</span>"
-      ],
-      [
-        "<span class=\"pm-sub\">accu-washlights, theaterspots, hazer</span>",
-        "<span class=\"pm-sub\">battery washlights, theatre spots, hazer</span>"
-      ],
-      [
-        "<span class=\"pm-titel\">Dansvloerlicht</span>",
-        "<span class=\"pm-titel\">Dancefloor lighting</span>"
-      ],
-      [
-        "<span class=\"pm-sub\">hybride moving heads en lichtshows</span>",
-        "<span class=\"pm-sub\">hybrid moving heads and light shows</span>"
-      ],
-      [
-        "<span class=\"pm-titel\">90&#x27;s vintage licht</span>",
-        "<span class=\"pm-titel\">90s vintage lighting</span>"
-      ],
-      [
-        "<span class=\"pm-sub\">Astrodisco en Golden Scan</span>",
-        "<span class=\"pm-sub\">Astrodisco and Golden Scan</span>"
-      ],
-      [
-        "<span class=\"pm-titel\">Dj&#x27;s en artiesten</span>",
-        "<span class=\"pm-titel\">DJs and artists</span>"
-      ],
-      [
-        "<span class=\"pm-sub\">vocalist, saxofonist, percussionist</span>",
-        "<span class=\"pm-sub\">vocalist, saxophonist, percussionist</span>"
-      ],
-      [
-        "<span class=\"pm-sub\">playlists of een live dj voor je koffiebar of bar</span>",
-        "<span class=\"pm-sub\">playlists or a live DJ for your coffee bar or bar</span>"
-      ],
-      [
-        "<span class=\"pm-titel\">Communicatieadvies</span>",
-        "<span class=\"pm-titel\">Communications advice</span>"
-      ],
-      [
-        "<span class=\"pm-sub\">boodschap, speeches, uitnodigingen, video</span>",
-        "<span class=\"pm-sub\">message, speeches, invitations, video</span>"
-      ],
-      [
-        "<span class=\"pm-titel\">Aankoopadvies licht en geluid</span>",
-        "<span class=\"pm-titel\">Purchase advice for light and sound</span>"
-      ],
-      [
-        "<span class=\"pm-sub\">merkonafhankelijk, voor venues</span>",
-        "<span class=\"pm-sub\">brand-independent, for venues</span>"
-      ],
-      [
         "#coffee-cuts\">Playlists</a>",
         "#coffee-cuts\">Playlists</a>"
       ],
       [
         "communicatieadvies.html\">Advies</a></p>",
         "communicatieadvies.html\">Advice</a></p>"
+      ],
+      [
+        "<span class=\"pt-titel\"><span>Geluid</span>",
+        "<span class=\"pt-titel\"><span>Sound</span>"
+      ],
+      [
+        "<span class=\"pt-titel\"><span>Dj-gear</span>",
+        "<span class=\"pt-titel\"><span>DJ gear</span>"
+      ],
+      [
+        "<span class=\"pt-titel\"><span>Licht</span>",
+        "<span class=\"pt-titel\"><span>Light</span>"
+      ],
+      [
+        "<span class=\"pt-titel\"><span>Dj&#x27;s</span>",
+        "<span class=\"pt-titel\"><span>DJs</span>"
+      ],
+      [
+        "<span class=\"pt-titel\"><span>Advies</span>",
+        "<span class=\"pt-titel\"><span>Advice</span>"
+      ],
+      [
+        "<span class=\"pt-titel\"><span>Sfeer­licht</span>",
+        "<span class=\"pt-titel\"><span>Ambient lighting</span>"
+      ],
+      [
+        "<span class=\"pt-titel\"><span>Dansvloer­licht</span>",
+        "<span class=\"pt-titel\"><span>Dancefloor lighting</span>"
+      ],
+      [
+        "<span class=\"pt-titel\"><span>90&#x27;s vintage licht</span>",
+        "<span class=\"pt-titel\"><span>90s vintage lighting</span>"
+      ],
+      [
+        "<span class=\"pt-titel\"><span>Dj&#x27;s en artiesten</span>",
+        "<span class=\"pt-titel\"><span>DJs and artists</span>"
+      ],
+      [
+        "<span class=\"pt-titel\"><span>Communicatie­advies</span>",
+        "<span class=\"pt-titel\"><span>Communications advice</span>"
+      ],
+      [
+        "<span class=\"pt-titel\"><span>Aankoop­advies</span>",
+        "<span class=\"pt-titel\"><span>Purchase advice</span>"
+      ],
+      [
+        "<span class=\"pt-sub\">RCF KX en Brooklyn Audio</span>",
+        "<span class=\"pt-sub\">RCF KX and Brooklyn Audio</span>"
+      ],
+      [
+        "<span class=\"pt-sub\">CDJ-3000X, V10, Euphonia, WARM2 en booth</span>",
+        "<span class=\"pt-sub\">CDJ-3000X, V10, Euphonia, WARM2 and booth</span>"
+      ],
+      [
+        "<span class=\"pt-sub\">sfeerlicht, dansvloerlicht en 90&#x27;s vintage licht</span>",
+        "<span class=\"pt-sub\">ambient, dancefloor and 90s vintage lighting</span>"
+      ],
+      [
+        "<span class=\"pt-sub\">dj&#x27;s en artiesten: vocalist, saxofonist, percussionist</span>",
+        "<span class=\"pt-sub\">DJs and artists: vocalist, saxophonist, percussionist</span>"
+      ],
+      [
+        "<span class=\"pt-sub\">coffee cuts en custom dj-mixes</span>",
+        "<span class=\"pt-sub\">coffee cuts and custom DJ mixes</span>"
+      ],
+      [
+        "<span class=\"pt-sub\">communicatieadvies en aankoopadvies</span>",
+        "<span class=\"pt-sub\">communications and purchase advice</span>"
+      ],
+      [
+        "<span class=\"pt-sub\">accu-washlights, theaterspots, hazer</span>",
+        "<span class=\"pt-sub\">battery washlights, theatre spots, hazer</span>"
+      ],
+      [
+        "<span class=\"pt-sub\">hybride moving heads en lichtshows</span>",
+        "<span class=\"pt-sub\">hybrid moving heads and light shows</span>"
+      ],
+      [
+        "<span class=\"pt-sub\">Astrodisco en Golden Scan</span>",
+        "<span class=\"pt-sub\">Astrodisco and Golden Scan</span>"
+      ],
+      [
+        "<span class=\"pt-sub\">vocalist, saxofonist, percussionist</span>",
+        "<span class=\"pt-sub\">vocalist, saxophonist, percussionist</span>"
+      ],
+      [
+        "<span class=\"pt-sub\">playlists of een live dj voor je koffiebar of bar</span>",
+        "<span class=\"pt-sub\">playlists or a live DJ for your coffee bar or bar</span>"
+      ],
+      [
+        "<span class=\"pt-sub\">boodschap, speeches, uitnodigingen, video</span>",
+        "<span class=\"pt-sub\">message, speeches, invitations, video</span>"
+      ],
+      [
+        "<span class=\"pt-sub\">licht en geluid, merkonafhankelijk, voor venues</span>",
+        "<span class=\"pt-sub\">light and sound, brand-independent, for venues</span>"
+      ],
+      [
+        "\">Geluid</button>",
+        "\">Sound</button>"
+      ],
+      [
+        "\">Licht</button>",
+        "\">Light</button>"
+      ],
+      [
+        "\">Muziek</button>",
+        "\">Music</button>"
+      ],
+      [
+        "\">Advies</button>",
+        "\">Advice</button>"
       ]
     ],
     "cases.html": [

@@ -38,7 +38,7 @@ Menu: **Cases · Voor wie we werken · Producten · Nieuws · Over HEAR**, plus 
 
 | Onderdeel | Bron |
 |---|---|
-| Homepage `site/index.html` | met de hand; het blok "Voor wie is HEAR" wordt door `bouw-doelgroepen.py` ingevoegd |
+| Homepage `site/index.html` | met de hand; het blok "Voor wie is HEAR" wordt door `bouw-doelgroepen.py` ingevoegd. Het blok "Hoogwaardige producten en diensten" (4 dec) staat er twee keer in: zes tegels voor desktop (`pt-breed`) en vier schakelaars met tegels voor schermen tot 900 px (`pt-smal`); wijzig je een tegel, doe dat op beide plekken. De opmaak staat onderaan `home.css`; de homepage laadt `home.css?v=…`, hoog dat nummer op als je de opmaak van de homepage wijzigt, anders zien terugkerende bezoekers de oude opmaak. Het oude blok staat in `archief/home-productlijst-tot-4dec.html` |
 | Doelgroeppagina's (zakelijke-events, merken-en-bureaus, dance-events, bijzondere-eventlocaties) en `doelgroepen.html` | `scripts/bouw-doelgroepen.py` |
 | Actiepagina `nieuwjaarsborrel.html` | `CAMPAGNE` in `scripts/bouw-doelgroepen.py` |
 | Landingspagina `coffeecuts-trial.html` | `scripts/bouw-coffeecuts-trial.py` (na `bouw-doelgroepen`, vóór `bouw-og`: kop, voet en formulierscript komen uit `nieuwjaarsborrel.html`) |

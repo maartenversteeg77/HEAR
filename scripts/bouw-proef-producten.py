@@ -9,7 +9,7 @@ Niet gelinkt vanaf de site, noindex. De echte homepage blijft ongewijzigd."""
 import pathlib, re, sys, html
 site = pathlib.Path(__file__).resolve().parent.parent / "site"
 s = (site / "index.html").read_text(encoding="utf-8")
-m = re.search(r'<section class="productlijst".*?</section>', s, re.S)
+m = re.search(r'<section class="productlijst[^"]*".*?</section>', s, re.S)
 if not m: sys.exit("NIET GEVONDEN: blok productlijst in index.html")
 e = html.escape
 
