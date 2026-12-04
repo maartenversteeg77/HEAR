@@ -58,11 +58,29 @@ def blok(b):
     return f'<article class="{cls}"{anker}><h2>{e(b["label"]).upper()}</h2><div>{kop}{ps}</div></article>'
 
 volgorde = data["paginas"]
+# Keuzemenu in de kop (4 dec): vervangt de bolletjes. Zelfde vier groepen als de homepage.
+PK_GROEPEN = [("Geluid", ("high-end-audio.html", "booth-dj-gear.html")), ("Licht", ("atmospheric-lighting.html", "dancefloor-lighting.html", "vintage-lighting.html")),
+              ("Muziek", ("artiesten.html", "custom-dj-mix.html")), ("Advies", ("communicatieadvies.html", "aankoopadvies.html"))]
+PK_KORT = {"custom-dj-mix.html": "Coffee cuts", "aankoopadvies.html": "Aankoopadvies"}  # korte naam op de knop
+PK_JS = ("<script>(function(){var k=document.querySelector('.pk-knop'),m=document.getElementById('pk-menu');if(!k||!m)return;"
+         "function zet(o){k.setAttribute('aria-expanded',o);m.hidden=!o}"
+         "k.addEventListener('click',function(e){e.stopPropagation();zet(m.hidden)});"
+         "document.addEventListener('click',function(e){if(!m.hidden&&!m.contains(e.target))zet(false)});"
+         "document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden){zet(false);k.focus()}})})();</script>")
 def zijnav(i):
     v, n = volgorde[i - 1], volgorde[(i + 1) % len(volgorde)]
-    bollen = "".join(f'<a href="{e(it["bestand"])}" title="{e(it["titel"])}"{AAN if k == i else ""}></a>' for k, it in enumerate(volgorde))
-    return (f'<nav class="zijnav" aria-label="Andere categorieën"><a class="pijl" href="{e(v["bestand"])}" title="{e(v["titel"])}" aria-label="Vorige: {e(v["titel"])}">←</a>'
-            f'<span class="bollen">{bollen}</span><a class="pijl" href="{e(n["bestand"])}" title="{e(n["titel"])}" aria-label="Volgende: {e(n["titel"])}">→</a></nav>')
+    nu = volgorde[i]
+    op = {it["bestand"]: it for it in volgorde}
+    rijen = ""
+    for naam, bestanden in PK_GROEPEN:
+        rijen += f'<li class="pk-groep">{naam}</li>'
+        for b in bestanden:
+            it = op[b]
+            rijen += f'<li><a href="{e(b)}"{" aria-current=\"page\"" if b == nu["bestand"] else ""}><span class="pk-t">{e(it["titel"])}</span></a></li>'
+    knop = (f'<div class="pk"><button type="button" class="pk-knop" aria-expanded="false" aria-controls="pk-menu"><span class="pk-t">{e(PK_KORT.get(nu["bestand"], nu["titel"]))}</span><i aria-hidden="true"></i></button>'
+            f'<ul class="pk-menu" id="pk-menu" hidden>{rijen}</ul></div>')
+    return (f'<nav class="zijnav zn-pk" aria-label="Andere categorieën"><a class="pijl" href="{e(v["bestand"])}" title="{e(v["titel"])}" aria-label="Vorige: {e(v["titel"])}">←</a>'
+            f'{knop}<a class="pijl" href="{e(n["bestand"])}" title="{e(n["titel"])}" aria-label="Volgende: {e(n["titel"])}">→</a>{PK_JS}</nav>')
 
 # Uitschuifpaneel "Alle producten" (alleen desktop, besluit 30 okt 2026): tab links, paneel schuift over de pagina. Gedrag in site/ps.js.
 DIENSTEN = {"communicatieadvies.html", "artiesten.html", "custom-dj-mix.html", "aankoopadvies.html"}
@@ -112,7 +130,7 @@ for i, pg in enumerate(data["paginas"]):
 {blokken}
 {('<nav class="verwijzingen" aria-label="Verder lezen">'+links+'</nav>') if links else ''}
 </main>'''
-    doc = f'''<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{e(beschrijving[:155])}"><title>{e(pg["titel"])} · HEAR</title><link rel="stylesheet" href="home.css"><link rel="stylesheet" href="styles.css"></head><body class="pagina">
+    doc = f'''<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{e(beschrijving[:155])}"><title>{e(pg["titel"])} · HEAR</title><link rel="stylesheet" href="home.css"><link rel="stylesheet" href="styles.css?v=20261204"></head><body class="pagina">
 {kop}
 {main}
 {paneel(i)}

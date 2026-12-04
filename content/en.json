@@ -770,6 +770,66 @@
     [
       "<span class=\"ps-t\">Overzicht van alles</span>",
       "<span class=\"ps-t\">See everything</span>"
+    ],
+    [
+      "<span class=\"pk-t\">Geluid</span>",
+      "<span class=\"pk-t\">Sound</span>"
+    ],
+    [
+      "<span class=\"pk-t\">Dj-gear</span>",
+      "<span class=\"pk-t\">DJ gear</span>"
+    ],
+    [
+      "<span class=\"pk-t\">Sfeerlicht</span>",
+      "<span class=\"pk-t\">Ambient lighting</span>"
+    ],
+    [
+      "<span class=\"pk-t\">Dansvloerlicht</span>",
+      "<span class=\"pk-t\">Dancefloor lighting</span>"
+    ],
+    [
+      "<span class=\"pk-t\">90&#x27;s vintage licht</span>",
+      "<span class=\"pk-t\">90s vintage lighting</span>"
+    ],
+    [
+      "<span class=\"pk-t\">Dj&#x27;s en artiesten</span>",
+      "<span class=\"pk-t\">DJs and artists</span>"
+    ],
+    [
+      "<span class=\"pk-t\">Coffee cuts en custom dj-mixes</span>",
+      "<span class=\"pk-t\">Coffee cuts and custom DJ mixes</span>"
+    ],
+    [
+      "<span class=\"pk-t\">Communicatieadvies</span>",
+      "<span class=\"pk-t\">Communications advice</span>"
+    ],
+    [
+      "<span class=\"pk-t\">Aankoopadvies licht en geluid</span>",
+      "<span class=\"pk-t\">Purchase advice for light and sound</span>"
+    ],
+    [
+      "<span class=\"pk-t\">Aankoopadvies</span>",
+      "<span class=\"pk-t\">Purchase advice</span>"
+    ],
+    [
+      "<li class=\"pk-groep\">Geluid</li>",
+      "<li class=\"pk-groep\">Sound</li>"
+    ],
+    [
+      "<li class=\"pk-groep\">Licht</li>",
+      "<li class=\"pk-groep\">Light</li>"
+    ],
+    [
+      "<li class=\"pk-groep\">Muziek</li>",
+      "<li class=\"pk-groep\">Music</li>"
+    ],
+    [
+      "<li class=\"pk-groep\">Advies</li>",
+      "<li class=\"pk-groep\">Advice</li>"
+    ],
+    [
+      "aria-label=\"Andere categorieën\"",
+      "aria-label=\"Other categories\""
     ]
   ],
   "cases_json": {
