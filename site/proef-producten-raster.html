@@ -17,9 +17,11 @@
 .pt-titel{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font:300 26px/1.1 var(--kop)}
 .pt-titel i{font:400 18px/1 var(--tekst);flex:none}
 .pt-titel span{min-width:0;hyphens:auto;overflow-wrap:anywhere}
-.pt-raster.n2 .pt-tegel img{aspect-ratio:2/1}
+@media (min-width:901px){.pt-raster.n2 .pt-tegel img{aspect-ratio:2/1}}
 .pt-sub{display:block;margin-top:5px;font:400 14px/1.4 var(--tekst);color:#c9c8c3}
 .pt-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:560px;margin:0 0 24px}
+.pt-tabs.k4{grid-template-columns:repeat(4,minmax(0,1fr));max-width:720px}
+@media (max-width:520px){.pt-tabs.k4{gap:6px}.pt-tabs.k4 .pl-tab{padding:12px 4px;font-size:10.5px;letter-spacing:.08em}}
 .pt-tabs .pl-tab{text-align:center;padding:13px 8px}
 .pt-raster [hidden]{display:none}
 .pt-raster.n2{grid-template-columns:repeat(2,minmax(0,1fr))}.pt-raster.n4{grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -128,7 +130,7 @@ if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){t=setInterval
 
   <section class="productlijst pt" aria-labelledby="producten-kop">
     <div class="pl-kop"><h2 class="strip-kop" id="producten-kop">Hoogwaardige producten en diensten</h2></div>
-    <p class="pt-proef">Proef: <b>zes tegels</b> · <a href="proef-producten-tabs.html">drie schakelaars</a> · <a href="index.html#producten-kop">huidige versie</a></p>
+    <p class="pt-proef">Proef: <b>zes tegels</b> · <a href="proef-producten-tabs.html">drie schakelaars</a> · <a href="proef-producten-vier.html">vier schakelaars</a> · <a href="index.html#producten-kop">huidige versie</a></p>
     <div class="pt-raster"><a class="pt-tegel" href="high-end-audio.html"><img src="img/diensten/kx-serie-familie.jpg" alt="RCF KX-serie: drie topkasten naast elkaar" loading="lazy"><span class="pt-tekst"><span class="pt-titel"><span>Geluid</span><i aria-hidden="true">→</i></span><span class="pt-sub">RCF KX en Brooklyn Audio</span></span></a><a class="pt-tegel" href="booth-dj-gear.html"><img src="img/diensten/euphonia.jpg" alt="AlphaTheta Euphonia rotary mixer in rood licht" loading="lazy"><span class="pt-tekst"><span class="pt-titel"><span>Dj-gear</span><i aria-hidden="true">→</i></span><span class="pt-sub">CDJ-3000X, V10, Euphonia, WARM2 en booth</span></span></a><a class="pt-tegel" href="diensten.html"><img src="img/diensten/dansvloerlicht-beams.jpg" alt="Rode en blauwe lichtbundels van moving heads" loading="lazy"><span class="pt-tekst"><span class="pt-titel"><span>Licht</span><i aria-hidden="true">→</i></span><span class="pt-sub">sfeerlicht, dansvloerlicht en 90&#x27;s vintage licht</span></span></a><a class="pt-tegel" href="artiesten.html"><img src="img/jubileum-breed.jpg" alt="Tuinfeest met dj en saxofonist" loading="lazy"><span class="pt-tekst"><span class="pt-titel"><span>Dj&#x27;s</span><i aria-hidden="true">→</i></span><span class="pt-sub">dj&#x27;s en artiesten: vocalist, saxofonist, percussionist</span></span></a><a class="pt-tegel" href="custom-dj-mix.html#coffee-cuts"><img src="img/diensten/coffee-cuts.jpg" alt="Coffee cuts: glas koffie op een vinylplaat in de zon" loading="lazy" style="object-position:center 8%"><span class="pt-tekst"><span class="pt-titel"><span>Playlists</span><i aria-hidden="true">→</i></span><span class="pt-sub">coffee cuts en custom dj-mixes</span></span></a><a class="pt-tegel" href="communicatieadvies.html"><img src="img/diensten/communicatieadvies-tegel.jpg" alt="Maarten Versteeg" loading="lazy" style="object-position:center 8%"><span class="pt-tekst"><span class="pt-titel"><span>Advies</span><i aria-hidden="true">→</i></span><span class="pt-sub">communicatieadvies en aankoopadvies</span></span></a></div>
   </section>
 

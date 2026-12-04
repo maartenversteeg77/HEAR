@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Proef (4 dec): het blok 'Hoogwaardige producten en diensten' op de homepage zonder dubbele tabfilter.
-Bouwt twee proefkopieën van de homepage; alleen dat blok is anders:
+Bouwt drie proefkopieën van de homepage; alleen dat blok is anders:
   proef-producten-raster.html   zes ingangen als raster, alles tegelijk zichtbaar, geen filter
   proef-producten-tabs.html     drie schakelaars naast elkaar (Geluid, Licht, Diensten) met de tegels eronder
+  proef-producten-vier.html     vier schakelaars (Geluid, Licht, Muziek, Advies)
 Gemaakt uit de echte homepage, dus draai dit script als laatste in de build.
 Niet gelinkt vanaf de site, noindex. De echte homepage blijft ongewijzigd."""
 import pathlib, re, sys, html
@@ -46,9 +47,11 @@ CSS = """<style>
 .pt-titel{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font:300 26px/1.1 var(--kop)}
 .pt-titel i{font:400 18px/1 var(--tekst);flex:none}
 .pt-titel span{min-width:0;hyphens:auto;overflow-wrap:anywhere}
-.pt-raster.n2 .pt-tegel img{aspect-ratio:2/1}
+@media (min-width:901px){.pt-raster.n2 .pt-tegel img{aspect-ratio:2/1}}
 .pt-sub{display:block;margin-top:5px;font:400 14px/1.4 var(--tekst);color:#c9c8c3}
 .pt-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:560px;margin:0 0 24px}
+.pt-tabs.k4{grid-template-columns:repeat(4,minmax(0,1fr));max-width:720px}
+@media (max-width:520px){.pt-tabs.k4{gap:6px}.pt-tabs.k4 .pl-tab{padding:12px 4px;font-size:10.5px;letter-spacing:.08em}}
 .pt-tabs .pl-tab{text-align:center;padding:13px 8px}
 .pt-raster [hidden]{display:none}
 .pt-raster.n2{grid-template-columns:repeat(2,minmax(0,1fr))}.pt-raster.n4{grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -57,7 +60,7 @@ CSS = """<style>
 </style>"""
 
 def proefregel(nu):
-    namen = [("raster", "proef-producten-raster.html", "zes tegels"), ("tabs", "proef-producten-tabs.html", "drie schakelaars"), ("live", "index.html#producten-kop", "huidige versie")]
+    namen = [("raster", "proef-producten-raster.html", "zes tegels"), ("tabs", "proef-producten-tabs.html", "drie schakelaars"), ("vier", "proef-producten-vier.html", "vier schakelaars"), ("live", "index.html#producten-kop", "huidige versie")]
     delen = [f"<b>{t}</b>" if k == nu else f'<a href="{h}">{t}</a>' for k, h, t in namen]
     return f'<p class="pt-proef">Proef: {" · ".join(delen)}</p>'
 
@@ -65,15 +68,17 @@ KOP = '<div class="pl-kop"><h2 class="strip-kop" id="producten-kop">Hoogwaardige
 raster = (f'<section class="productlijst pt" aria-labelledby="producten-kop">\n    {KOP}\n    {proefregel("raster")}\n'
           f'    <div class="pt-raster">{"".join(tegel(k) for k in ("geluid", "dj", "licht", "djs", "playlists", "advies"))}</div>\n  </section>')
 
-GROEPEN = [("geluid", "Geluid", ("geluid", "dj")), ("licht", "Licht", ("sfeer", "dansvloer", "vintage")), ("diensten", "Diensten", ("muziek", "coffee", "communicatie", "aankoop"))]
-knoppen = "".join(f'<button type="button" role="tab" class="pl-tab{" aan" if i == 0 else ""}" aria-selected="{"true" if i == 0 else "false"}" data-g="{g}" data-n="{len(ks)}">{naam}</button>' for i, (g, naam, ks) in enumerate(GROEPEN))
-tegels = "".join(tegel(k, g) for g, _, ks in GROEPEN for k in ks)
+def schakelaars(groepen, nu):
+    knoppen = "".join(f'<button type="button" role="tab" class="pl-tab{" aan" if i == 0 else ""}" aria-selected="{"true" if i == 0 else "false"}" data-g="{g}" data-n="{len(ks)}">{naam}</button>' for i, (g, naam, ks) in enumerate(groepen))
+    tegels = "".join(tegel(k, g) for g, _, ks in groepen for k in ks)
+    return (f'<section class="productlijst pt" aria-labelledby="producten-kop">\n    {KOP}\n    {proefregel(nu)}\n'
+            f'    <div class="pt-tabs k{len(groepen)}" role="tablist" aria-label="Soort aanbod">{knoppen}</div>\n    <div class="pt-raster">{tegels}</div>\n    {JS}\n  </section>')
 JS = ("<script>(function(){var w=document.querySelector('.productlijst.pt'),t=[].slice.call(w.querySelectorAll('.pt-tabs .pl-tab')),r=w.querySelector('.pt-raster'),x=r.querySelectorAll('.pt-tegel');"
       "function kies(b){t.forEach(function(k){var a=k===b;k.classList.toggle('aan',a);k.setAttribute('aria-selected',a)});"
       "[].forEach.call(x,function(a){a.hidden=a.dataset.g!==b.dataset.g});r.className='pt-raster n'+b.dataset.n}"
       "t.forEach(function(k){k.addEventListener('click',function(){kies(k)})});kies(t[0])})();</script>")
-tabs = (f'<section class="productlijst pt" aria-labelledby="producten-kop">\n    {KOP}\n    {proefregel("tabs")}\n'
-        f'    <div class="pt-tabs" role="tablist" aria-label="Soort aanbod">{knoppen}</div>\n    <div class="pt-raster">{tegels}</div>\n    {JS}\n  </section>')
+tabs = schakelaars([("geluid", "Geluid", ("geluid", "dj")), ("licht", "Licht", ("sfeer", "dansvloer", "vintage")), ("diensten", "Diensten", ("muziek", "coffee", "communicatie", "aankoop"))], "tabs")
+vier = schakelaars([("geluid", "Geluid", ("geluid", "dj")), ("licht", "Licht", ("sfeer", "dansvloer", "vintage")), ("muziek", "Muziek", ("muziek", "coffee")), ("advies", "Advies", ("communicatie", "aankoop"))], "vier")
 
 def pagina(blok, naam, titel):
     t = s[:m.start()] + blok + s[m.end():]
@@ -86,3 +91,4 @@ def pagina(blok, naam, titel):
     print("ok", naam)
 pagina(raster, "proef-producten-raster.html", "producten als raster")
 pagina(tabs, "proef-producten-tabs.html", "producten met drie schakelaars")
+pagina(vier, "proef-producten-vier.html", "producten met vier schakelaars")
