@@ -18,15 +18,15 @@ T = {
  "geluid": ("Geluid", "RCF KX en Brooklyn Audio", "high-end-audio.html", "img/diensten/kx-serie-familie.jpg", "RCF KX-serie: drie topkasten naast elkaar", ""),
  "dj": ("Dj-gear", "CDJ-3000X, V10, Euphonia, WARM2 en booth", "booth-dj-gear.html", "img/diensten/euphonia.jpg", "AlphaTheta Euphonia rotary mixer in rood licht", ""),
  "licht": ("Licht", "sfeerlicht, dansvloerlicht en 90's vintage licht", "diensten.html", "img/diensten/dansvloerlicht-beams.jpg", "Rode en blauwe lichtbundels van moving heads", ""),
- "sfeer": ("Sfeerlicht", "accu-washlights, theaterspots, hazer", "atmospheric-lighting.html", "img/diensten/pixelpars.jpg", "ADJ ElectraPix Par 7 met lichtzuilen en bol", ""),
- "dansvloer": ("Dansvloerlicht", "hybride moving heads en lichtshows", "dancefloor-lighting.html", "img/diensten/dansvloerlicht-beams.jpg", "Rode en blauwe lichtbundels van moving heads", ""),
+ "sfeer": ("Sfeer\u00adlicht", "accu-washlights, theaterspots, hazer", "atmospheric-lighting.html", "img/diensten/pixelpars.jpg", "ADJ ElectraPix Par 7 met lichtzuilen en bol", ""),
+ "dansvloer": ("Dansvloer\u00adlicht", "hybride moving heads en lichtshows", "dancefloor-lighting.html", "img/diensten/dansvloerlicht-beams.jpg", "Rode en blauwe lichtbundels van moving heads", ""),
  "vintage": ("90's vintage licht", "Astrodisco en Golden Scan", "vintage-lighting.html", "img/diensten/astrodisco-breed.jpg", "Clay Paky Astrodisco", ""),
  "muziek": ("Dj's en artiesten", "vocalist, saxofonist, percussionist", "artiesten.html", "img/jubileum-breed.jpg", "Tuinfeest met dj en saxofonist", ""),
  "djs": ("Dj's", "dj's en artiesten: vocalist, saxofonist, percussionist", "artiesten.html", "img/jubileum-breed.jpg", "Tuinfeest met dj en saxofonist", ""),
  "coffee": ("Coffee cuts", "playlists of een live dj voor je koffiebar of bar", "custom-dj-mix.html#coffee-cuts", "img/diensten/coffee-cuts.jpg", "Coffee cuts: glas koffie op een vinylplaat in de zon", "center 8%"),
  "playlists": ("Playlists", "coffee cuts en custom dj-mixes", "custom-dj-mix.html#coffee-cuts", "img/diensten/coffee-cuts.jpg", "Coffee cuts: glas koffie op een vinylplaat in de zon", "center 8%"),
- "communicatie": ("Communicatieadvies", "boodschap, speeches, uitnodigingen, video", "communicatieadvies.html", "img/diensten/communicatieadvies-tegel.jpg", "Maarten Versteeg", "center 8%"),
- "aankoop": ("Aankoopadvies", "licht en geluid, merkonafhankelijk, voor venues", "aankoopadvies.html", "img/diensten/aankoopadvies-meting.jpg", "Akoestische meting van een speaker in een meetkamer", ""),
+ "communicatie": ("Communicatie\u00adadvies", "boodschap, speeches, uitnodigingen, video", "communicatieadvies.html", "img/diensten/communicatieadvies-tegel.jpg", "Maarten Versteeg", "center 8%"),
+ "aankoop": ("Aankoop\u00adadvies", "licht en geluid, merkonafhankelijk, voor venues", "aankoopadvies.html", "img/diensten/aankoopadvies-meting.jpg", "Akoestische meting van een speaker in een meetkamer", ""),
  "advies": ("Advies", "communicatieadvies en aankoopadvies", "communicatieadvies.html", "img/diensten/communicatieadvies-tegel.jpg", "Maarten Versteeg", "center 8%"),
 }
 def tegel(k, groep=""):
@@ -46,7 +46,7 @@ CSS = """<style>
 .pt-tekst{display:block;padding:14px 16px 16px}
 .pt-titel{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font:300 26px/1.1 var(--kop)}
 .pt-titel i{font:400 18px/1 var(--tekst);flex:none}
-.pt-titel span{min-width:0;hyphens:auto;overflow-wrap:anywhere}
+.pt-titel span{min-width:0;hyphens:manual;overflow-wrap:break-word}
 @media (min-width:901px){.pt-raster.n2 .pt-tegel img{aspect-ratio:2/1}}
 .pt-sub{display:block;margin-top:5px;font:400 14px/1.4 var(--tekst);color:#c9c8c3}
 .pt-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:560px;margin:0 0 24px}
