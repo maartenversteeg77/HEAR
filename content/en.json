@@ -834,6 +834,50 @@
     [
       "<span class=\"pk-t\">Coffee cuts &amp; dj-mixes</span>",
       "<span class=\"pk-t\">Coffee cuts &amp; DJ mixes</span>"
+    ],
+    [
+      "<small class=\"kb-sub\">RCF KX en Brooklyn Audio</small>",
+      "<small class=\"kb-sub\">RCF KX and Brooklyn Audio</small>"
+    ],
+    [
+      "<small class=\"kb-sub\">CDJ-3000X, V10, Euphonia, WARM2 en booth</small>",
+      "<small class=\"kb-sub\">CDJ-3000X, V10, Euphonia, WARM2 and booth</small>"
+    ],
+    [
+      "<small class=\"kb-sub\">accu-washlights, theaterspots, hazer</small>",
+      "<small class=\"kb-sub\">battery washlights, theatre spots, hazer</small>"
+    ],
+    [
+      "<small class=\"kb-sub\">hybride moving heads en lichtshows</small>",
+      "<small class=\"kb-sub\">hybrid moving heads and light shows</small>"
+    ],
+    [
+      "<small class=\"kb-sub\">Astrodisco en Golden Scan</small>",
+      "<small class=\"kb-sub\">Astrodisco and Golden Scan</small>"
+    ],
+    [
+      "<small class=\"kb-sub\">vocalist, saxofonist, percussionist</small>",
+      "<small class=\"kb-sub\">vocalist, saxophonist, percussionist</small>"
+    ],
+    [
+      "<small class=\"kb-sub\">playlists of een live dj voor je koffiebar of bar</small>",
+      "<small class=\"kb-sub\">playlists or a live DJ for your coffee bar or bar</small>"
+    ],
+    [
+      "<small class=\"kb-sub\">boodschap, speeches, uitnodigingen, video</small>",
+      "<small class=\"kb-sub\">message, speeches, invitations, video</small>"
+    ],
+    [
+      "<small class=\"kb-sub\">licht en geluid, merkonafhankelijk, voor venues</small>",
+      "<small class=\"kb-sub\">light and sound, brand-independent, for venues</small>"
+    ],
+    [
+      "alt=\"RCF line array boven een podium in blauw licht\"",
+      "alt=\"RCF line array above a stage in blue light\""
+    ],
+    [
+      "alt=\"Gasten dansen met een glas wijn in de hand, een saxofonist speelt op de voorgrond\"",
+      "alt=\"Guests dancing with a glass of wine in hand, a saxophonist playing in the foreground\""
     ]
   ],
   "cases_json": {
@@ -2306,6 +2350,10 @@
       [
         ">ZO WERKEN WE<",
         ">HOW WE WORK<"
+      ],
+      [
+        "alt=\"Sneakers op verlichte plateaus onder theaterspots, in een hal met blauw licht\"",
+        "alt=\"Sneakers on lit platforms under theatre spots, in a hall with blue light\""
       ]
     ],
     "dancefloor-lighting.html": [

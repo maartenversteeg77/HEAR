@@ -58,11 +58,24 @@ def blok(b):
     return f'<article class="{cls}"{anker}><h2>{e(b["label"]).upper()}</h2><div>{kop}{ps}</div></article>'
 
 volgorde = data["paginas"]
-# Kop met keuzemenu (4 dec): de paginanaam is de grote titel in een kader met pijltje en is zelf het menu;
-# de kernzin staat er als ondertitel onder. Zelfde vier groepen als de homepage. Vervangt de bolletjes en de tab "Alle producten".
+# Kop met beeldband en keuzemenu (4 dec): een lage, brede uitsnede die laat zien wat het menu zegt, met het keuzemenu erover
+# (zelfde vorm als op de overzichtspagina). De kernzin staat er als ondertitel onder. Zelfde vier groepen als de homepage.
+# Vervangt de bolletjes, de tab "Alle producten" en het kader met de paginanaam.
 PK_GROEPEN = [("Geluid", ("high-end-audio.html", "booth-dj-gear.html")), ("Licht", ("atmospheric-lighting.html", "dancefloor-lighting.html", "vintage-lighting.html")),
               ("Muziek", ("artiesten.html", "custom-dj-mix.html")), ("Advies", ("communicatieadvies.html", "aankoopadvies.html"))]
 PK_NAAM = {"custom-dj-mix.html": "Coffee cuts & dj-mixes"}  # kortere naam in de kop en in het menu
+# per pagina: beeld, alt, uitsnede (object-position), regel onder de naam. De uitsnede is op het oog gekozen: bekijk de pagina na een wissel van beeld.
+PK_BEELD = {
+    "high-end-audio.html": ("img/diensten/rcf-zaal.jpg", "RCF line array boven een podium in blauw licht", "center 45%", "RCF KX en Brooklyn Audio"),
+    "booth-dj-gear.html": ("img/diensten/euphonia.jpg", "AlphaTheta Euphonia rotary mixer in rood licht", "center 34%", "CDJ-3000X, V10, Euphonia, WARM2 en booth"),
+    "atmospheric-lighting.html": ("img/case-productpresentatie.jpg", "Sneakers op verlichte plateaus onder theaterspots, in een hal met blauw licht", "center 35%", "accu-washlights, theaterspots, hazer"),
+    "dancefloor-lighting.html": ("img/diensten/dansvloerlicht-beams.jpg", "Rode en blauwe lichtbundels van moving heads", "center 50%", "hybride moving heads en lichtshows"),
+    "vintage-lighting.html": ("img/diensten/astrodisco-breed.jpg", "Clay Paky Astrodisco", "center 75%", "Astrodisco en Golden Scan"),
+    "artiesten.html": ("img/case-creativegrounds.jpg", "Gasten dansen met een glas wijn in de hand, een saxofonist speelt op de voorgrond", "center 35%", "vocalist, saxofonist, percussionist"),
+    "custom-dj-mix.html": ("img/diensten/coffee-cuts.jpg", "Coffee cuts: glas koffie op een vinylplaat in de zon", "center 78%;--pm:center 100%;--zm:1.5;--zo:62% 100%", "playlists of een live dj voor je koffiebar of bar"),
+    "communicatieadvies.html": ("img/diensten/communicatieadvies-tegel.jpg", "Maarten Versteeg", "center 20%", "boodschap, speeches, uitnodigingen, video"),
+    "aankoopadvies.html": ("img/diensten/aankoopadvies-meting.jpg", "Akoestische meting van een speaker in een meetkamer", "center 50%", "licht en geluid, merkonafhankelijk, voor venues"),
+}
 PK_JS = ("<script>(function(){var k=document.querySelector('.pk-knop'),m=document.getElementById('pk-menu');if(!k||!m)return;"
          "function zet(o){k.setAttribute('aria-expanded',o);m.hidden=!o}"
          "k.addEventListener('click',function(e){e.stopPropagation();zet(m.hidden)});"
@@ -70,18 +83,21 @@ PK_JS = ("<script>(function(){var k=document.querySelector('.pk-knop'),m=documen
          "document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden){zet(false);k.focus()}})})();</script>")
 def pk_naam(it): return PK_NAAM.get(it["bestand"], it["titel"])
 def kop_keuze(i):
-    """Titel met keuzemenu (h1). De pijlen staan er onzichtbaar bij: het vegen op mobiel gebruikt ze."""
+    """Beeldband met keuzemenu (h1). De pijlen staan er onzichtbaar bij: het vegen op mobiel gebruikt ze."""
     v, n = volgorde[i - 1], volgorde[(i + 1) % len(volgorde)]
     nu = volgorde[i]
     op = {it["bestand"]: it for it in volgorde}
+    beeld, alt, pos, sub = PK_BEELD[nu["bestand"]]
     rijen = ""
     for naam, bestanden in PK_GROEPEN:
         rijen += f'<li class="pk-groep">{naam}</li>'
         for b in bestanden:
             rijen += f'<li><a href="{e(b)}"{" aria-current=\"page\"" if b == nu["bestand"] else ""}><span class="pk-t">{e(pk_naam(op[b]))}</span></a></li>'
     veeg = (f'<nav class="zijnav kk-veeg" aria-hidden="true"><a class="pijl" href="{e(v["bestand"])}" tabindex="-1">←</a><a class="pijl" href="{e(n["bestand"])}" tabindex="-1">→</a></nav>')
-    return (f'{veeg}<h1 class="kk"><span class="pk"><button type="button" class="pk-knop kk-knop" aria-expanded="false" aria-controls="pk-menu"><span class="pk-t">{e(pk_naam(nu))}</span><i aria-hidden="true"></i></button>'
-            f'<ul class="pk-menu" id="pk-menu" hidden>{rijen}</ul></span></h1>')
+    return (f'{veeg}<div class="kb-band"><div class="kb-beeld"><img src="{e(beeld)}" alt="{e(alt)}" style="--p:{pos}"></div>'
+            f'<h1 class="kb-kies"><span class="pk"><button type="button" class="pk-knop kb-knop" aria-expanded="false" aria-controls="pk-menu">'
+            f'<span class="kb-titel"><span class="pk-t">{e(pk_naam(nu))}</span></span><small class="kb-sub">{e(sub)}</small><i aria-hidden="true"></i></button>'
+            f'<ul class="pk-menu" id="pk-menu" hidden>{rijen}</ul></span></h1></div>')
 
 # Uitschuifpaneel "Alle producten" (alleen desktop, besluit 30 okt 2026): tab links, paneel schuift over de pagina. Gedrag in site/ps.js.
 DIENSTEN = {"communicatieadvies.html", "artiesten.html", "custom-dj-mix.html", "aankoopadvies.html"}
@@ -131,7 +147,7 @@ for i, pg in enumerate(data["paginas"]):
 {blokken}
 {('<nav class="verwijzingen" aria-label="Verder lezen">'+links+'</nav>') if links else ''}
 </main>'''
-    doc = f'''<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{e(beschrijving[:155])}"><title>{e(pg["titel"])} · HEAR</title><link rel="stylesheet" href="home.css"><link rel="stylesheet" href="styles.css?v=20261204b"></head><body class="pagina">
+    doc = f'''<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{e(beschrijving[:155])}"><title>{e(pg["titel"])} · HEAR</title><link rel="stylesheet" href="home.css"><link rel="stylesheet" href="styles.css?v=20261204c"></head><body class="pagina">
 {kop}
 {main}
 {voet}
