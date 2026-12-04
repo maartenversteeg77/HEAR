@@ -830,6 +830,10 @@
     [
       "aria-label=\"Andere categorieën\"",
       "aria-label=\"Other categories\""
+    ],
+    [
+      "<span class=\"pk-t\">Coffee cuts &amp; dj-mixes</span>",
+      "<span class=\"pk-t\">Coffee cuts &amp; DJ mixes</span>"
     ]
   ],
   "cases_json": {
