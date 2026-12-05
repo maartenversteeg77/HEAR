@@ -21,9 +21,9 @@ DOEL = [
       tegel_en="Brands, stores, creatives and agencies",
       uitleg_en="Who organise a brand activation, product launch, collection presentation, fashion show or in-store event.",
       beeld="img/doelgroepen/merken.jpg", pos="78% 40%", alt="Een creatief en een projectleider in gesprek in een galerie"),
- dict(bestand="dance-events.html", kort="Dance-events", tegel="Organisatoren van (dance)&nbsp;events",
+ dict(bestand="dance-events.html", kort="Dance-events", tegel="Organisatoren van dance&nbsp;events",
       uitleg="Promotors of andere ondernemers die een feest met dj's en artiesten organiseren.",
-      tegel_en="(Dance) event organisers", uitleg_en="Promoters and other entrepreneurs throwing a party with DJs and artists.",
+      tegel_en="Dance event organisers", uitleg_en="Promoters and other entrepreneurs throwing a party with DJs and artists.",
       beeld="img/doelgroepen/dance.jpg", pos="50% 45%", alt="Twee dj's overleggen achter de booth in rood licht"),
  dict(bestand="bijzondere-eventlocaties.html", kort="Eventlocaties", tegel="Eigenaren en exploitanten van eventlocaties",
       uitleg="Die steeds een andere klant moeten servicen: vandaag een modeshow, morgen een seminar, overmorgen een bedrijfsfeest met dj.",
@@ -136,7 +136,7 @@ P["zakelijke-events.html"] = dict(titel="Eventmanagers en communicatieprofession
   contact("Werk je aan een netwerkdag, seminar of zakelijke borrel?", "Landingspagina eventmanagers", "Bijvoorbeeld: seminar voor 120 gasten in maart, met borrel"),
   eerder("Deze opdrachtgevers gingen je voor", ["gemeentelijk-netwerkevent.html", "jubileum-ondernemersnetwerk.html"])])
 
-P["dance-events.html"] = dict(titel="Organisatoren van (dance) events", h1="Organisatoren van<br> (dance)&nbsp;events",
+P["dance-events.html"] = dict(titel="Organisatoren van dance events", h1="Organisatoren van<br> dance&nbsp;events",
  beschrijving="Clubgeluid op elke plek: een modulair, doorgerekend geluidssysteem van Brooklyn Audio en RCF, een rider-proof booth en licht dat bij het moment past.",
  delen=[
   intro("Je wilt dat je feest klinkt als een goede club. Ook als het plaatsvindt in een loods, een skatehal of een ruimte die maar één nacht van jou is.",
