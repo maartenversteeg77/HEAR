@@ -878,6 +878,14 @@
     [
       "alt=\"Gasten dansen met een glas wijn in de hand, een saxofonist speelt op de voorgrond\"",
       "alt=\"Guests dancing with a glass of wine in hand, a saxophonist playing in the foreground\""
+    ],
+    [
+      "<a href=\"#cases\">Bekijk de cases <",
+      "<a href=\"#cases\">See the cases <"
+    ],
+    [
+      "<a href=\"#cases\">Bekijk de case <",
+      "<a href=\"#cases\">See the case study <"
     ]
   ],
   "cases_json": {

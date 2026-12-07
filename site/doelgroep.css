@@ -141,3 +141,7 @@
 .lp-keuze small{font-size:14px;color:var(--grijsd)}
 .lp-keuze:not(:has(label:not([hidden]))){display:none}
 .lp-form label{line-height:1.3}
+/* link achter de intro die naar de cases onderaan scrolt (7 dec) */
+.lp-tekst .lp-naar-cases{margin:0 0 1em;padding-top:2px;font-size:clamp(16px,1.15vw,19px)}
+#cases{scroll-margin-top:24px}
+@media (prefers-reduced-motion:no-preference){html:has(.lp-naar-cases){scroll-behavior:smooth}}

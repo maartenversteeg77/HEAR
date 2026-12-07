@@ -62,9 +62,11 @@ def vraagknoppen(tekst, wa_tekst, onderwerp):
     return (f'<div class="lp-vraag"><p>{tekst}</p><div class="lp-vraag-knoppen">'
             f'<a class="kv-knop" href="https://wa.me/31624560220?text={quote(wa_tekst)}" target="_blank" rel="noopener" data-whatsapp>{IC_CHAT}WhatsApp</a>'
             f'<a class="kv-knop" href="mailto:maarten@hear.nl?subject={quote(onderwerp)}">{IC_MAIL}Mail</a></div></div>')
-def intro(lead, alineas, na=""):
+def intro(lead, alineas, na="", cases=0):
+    # cases: aantal cases onderaan de pagina; geeft een link die daarheen scrolt (7 dec)
+    naar = f'<p class="lp-meer lp-naar-cases"><a href="#cases">Bekijk de {"case" if cases == 1 else "cases"} <span aria-hidden="true">↓</span></a></p>' if cases else ""
     return (f'<section class="lp-band"><div class="lp-twee"><p class="lp-lead">{lead}</p>'
-            f'<div class="lp-tekst">{"".join(f"<p>{a}</p>" for a in alineas)}{na}</div></div></section>')
+            f'<div class="lp-tekst">{"".join(f"<p>{a}</p>" for a in alineas)}{naar}{na}</div></div></section>')
 def filo(label, kop, alineas):
     return (f'<section class="lp-band"><div class="lp-twee"><h2 class="lp-strip">{label}</h2><p class="lp-motto">{kop}</p>'
             f'<div class="lp-tekst">{"".join(f"<p>{a}</p>" for a in alineas)}</div></div></section>')
@@ -96,7 +98,7 @@ def eerder(kop, links, quote=None):
               + f'><div><span class="lp-chip">{chip}</span><h3>{e(c.get("tegel_titel") or c["titel"].replace(chr(10), " "))}</h3><p>{e(c.get("tegel_tekst") or c["tekst"])}</p></div></a>')
     if quote: t += f'<blockquote class="lp-quote"><p>“{quote}”</p><footer>De opdrachtgever</footer></blockquote>'
     kol = len(links) + (1 if quote else 0)
-    return f'<section class="lp-band"><h2 class="lp-strip">{kop}</h2><div class="lp-cases" style="--kol:{max(2, kol)}">{t}</div></section>'
+    return f'<section class="lp-band" id="cases"><h2 class="lp-strip">{kop}</h2><div class="lp-cases" style="--kol:{max(2, kol)}">{t}</div></section>'
 def contact(kop, bron, voorbeeld):
     return f'''<section class="lp-band lp-contact" id="contact"><div class="lp-twee"><div><h2>{kop}</h2><p>Laat je gegevens achter, dan neem ik contact met je op.</p>
 <div class="lp-wie"><img src="img/maarten-adviseur.jpg" alt="Maarten Versteeg" loading="lazy" style="object-position:50% 20%"><div><b>Maarten Versteeg</b><span>Oprichter HEAR</span></div></div></div>
@@ -116,7 +118,7 @@ P["zakelijke-events.html"] = dict(titel="Eventmanagers en communicatieprofession
  delen=[
   intro("Een relatie-event, jubileum, personeelsfeest of (nieuwjaars)borrel is het visitekaartje van je organisatie. En het moment waarop je collega's en relaties fysiek ontmoet.",
         ["Als eventmanager zorg je dat het programma soepel loopt. Soms is dat een dagdeel met sprekers en daarna een borrel, soms is het de hele avond feest, voor personeel, relaties of allebei.",
-         "Wij zorgen dat de audiovisuele ondersteuning het verhaal volgt. Sprekers zijn goed verstaanbaar, en de borrel of het feest krijgt licht en muziek die bij het moment passen. Alles afgestemd op de ruimte, ook als dat een kale industriële hal is die we ombouwen tot eventlocatie."]),
+         "Wij zorgen dat de audiovisuele ondersteuning het verhaal volgt. Sprekers zijn goed verstaanbaar, en de borrel of het feest krijgt licht en muziek die bij het moment passen. Alles afgestemd op de ruimte, ook als dat een kale industriële hal is die we ombouwen tot eventlocatie."], cases=2),
   aanbod("Wat we je bieden", [
    kaart("Concept en branding", [("Meedenken over concept en sfeer", "Met 25 jaar ervaring in corporate communicatie"),
      ("Je huisstijl in licht", "Sfeerlicht in je huisstijlkleuren en je logo geprojecteerd op wand of vloer"),
@@ -141,7 +143,7 @@ P["dance-events.html"] = dict(titel="Organisatoren van dance events", h1="Organi
  delen=[
   intro("Je wilt dat je feest klinkt als een goede club. Ook als het plaatsvindt in een loods, een skatehal of een ruimte die maar één nacht van jou is.",
         ["Als promotor of collectief werk je met een andere locatie per avond, korte opbouwtijden en dj's met een rider. Geef je een eigen feest, dan wil je hetzelfde niveau als de clubs waar je zelf graag komt.",
-         "Wij zorgen dat de dansvloer de hele avond werkt: geluid dat overal goed klinkt, een booth waar elke dj meteen kan draaien en licht dat past bij het moment."]),
+         "Wij zorgen dat de dansvloer de hele avond werkt: geluid dat overal goed klinkt, een booth waar elke dj meteen kan draaien en licht dat past bij het moment."], cases=3),
   filo("Ons geluid", "Gelijkmatig, warm en doorgerekend", [
    "Een goed geluidssysteem is niet het hardste systeem. Het geluid ligt gelijkmatig over de dansvloer: vooraan niet te hard, achterin niet dun. Het geluid is vol, goed verstaanbaar en niet schel, zodat het voor bezoekers prettig blijft.",
    "Daarvoor werken we met twee merken die hun hele systeem zelf ontwerpen en bouwen. Brooklyn Audio uit Nederland ontwerpt al zijn kasten met dezelfde fasekarakteristiek. Daardoor kun je ze in elke combinatie inzetten zonder dat het geluid uit elkaar valt, en klinkt een kleine opstelling hetzelfde als een grote. Van RCF uit Italië gebruiken we de KX-serie, de nieuwe topserie van het merk, met tops die de directheid van een point source combineren met de worp van een line source.",
@@ -172,7 +174,7 @@ P["merken-en-bureaus.html"] = dict(titel="Merken, creatieven en bureaus", h1="Me
  delen=[
   intro("Je merk, je product of je catwalk is het vertrekpunt. Daaromheen bedenken we samen de hele beleving.",
         ["We werken graag samen met de creatieven van het merk of het bureau. Jullie brengen het concept en de merkidentiteit, wij de vertaling naar licht, geluid en muziek.",
-         "Zo wordt een productdemo, een etalage of een catwalk een moment dat past bij de rest van de campagne."]),
+         "Zo wordt een productdemo, een etalage of een catwalk een moment dat past bij de rest van de campagne."], cases=1),
   momenten("Samen vormgeven", "De momenten die het verschil maken", ["De reveal van een product of collectie", "Een demo-area waar het product centraal staat",
    "De etalage of het in-store moment", "De catwalk", "Een fotogenieke plek of branded backdrop", "Een interviewhoek voor pers en content",
    "De omslag naar een feest, als de avond daarom vraagt"]),
@@ -205,7 +207,7 @@ P["bijzondere-eventlocaties.html"] = dict(titel="Eigenaren en exploitanten van e
  delen=[
   intro("Vandaag een modeshow, morgen een seminar, overmorgen een bedrijfsfeest met dj. Elke klant vraagt om een andere opzet.",
         ["Wij vertalen de vraag van je klant naar een passende opzet in licht, geluid en muziek. In overleg met jou loopt het contact met de eindklant via jou of via ons, en we houden je steeds op de hoogte. Als je wilt, koppelen we daar een digitale planner aan."],
-        na=vraagknoppen("Informeer naar onze partnershipmodellen.", "Hoi Maarten, ik wil graag meer weten over de partnershipmodellen van HEAR.", "Partnershipmodellen HEAR")),
+        na=vraagknoppen("Informeer naar onze partnershipmodellen.", "Hoi Maarten, ik wil graag meer weten over de partnershipmodellen van HEAR.", "Partnershipmodellen HEAR"), cases=2),
   momenten("Je klanten", "Je klanten en hun vragen", ["Een seminar met sprekers en een presentatie", "Een modeshow of collectiepresentatie",
    "Een bedrijfsfeest met dj", "Een productlancering", "Een diner met muziek op de achtergrond", "Een clubnacht of pop-up", "Een bruiloft of privéfeest"],
    sub="Je moet van alle markten thuis zijn. HEAR en ons netwerk kunnen die vragen voor je oppakken."),
